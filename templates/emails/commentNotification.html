@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .content {
+            padding: 30px;
+            color: #333;
+            line-height: 1.6;
+        }
+        blockquote {
+            background-color: #f9f9f9;
+            border-left: 4px solid #4CAF50;
+            margin: 15px 0;
+            padding: 15px;
+            font-style: italic;
+            color: #555;
+        }
+        .post-title {
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 20px 0;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .footer {
+            background-color: #f4f4f4;
+            padding: 15px;
+            text-align: center;
+            color: #888;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+     <div class="container">
+    <div class="header">New Comment on Your Post</div>
+    <p>Hello {{postAuthor}},</p>
+    <p><strong>{{commenter}}</strong> commented on your post:</p>
+    <blockquote>{{commentContent}}</blockquote>
+    <p>Post: <strong>{{postTitle}}</strong></p>
+    <div class="footer">Stay engaged 🚀</div>
+  </div>
+</body>
+</html>
